@@ -19,7 +19,7 @@ FILE *GENOME_FILE;
 int main(int argc, char *argv[]) {
   char one_line[120];
   static char genome[28000000];   /* max genome size is 8 Mbases */
-  char Ch;
+  int Ch;
   short int Base;
   long int window_size=2000, shift=1000, this_window;
   long int start, total_codons=0, GC_count;
